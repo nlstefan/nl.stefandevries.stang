@@ -46,7 +46,7 @@ Alles staat lokaal op je toestel. Geen account, geen tracking, geen analytics. M
 
 Stang werkt in het Nederlands en Engels, in kg of lb, met een licht en donker thema.
 
-###Support
+### Support
 Voor ondersteuning, stuur een e-mail naar: stangapp@proton.me
 
 ### Privacy Statement
@@ -103,7 +103,7 @@ Everything is stored locally on your device. No account, no tracking, no analyti
 
 Stang is available in English and Dutch, in kg or lb, with light and dark themes.
 
-###Support
+### Support
 For support, send an e-mail to: stangapp@proton.me
 
 ### Privacy Statement
