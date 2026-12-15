@@ -1,3 +1,5 @@
+##Stang - Workout Logger
+
 ## Nederlands (nl-NL)
 
 ### Naam
