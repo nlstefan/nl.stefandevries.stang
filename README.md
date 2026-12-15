@@ -46,6 +46,9 @@ Alles staat lokaal op je toestel. Geen account, geen tracking, geen analytics. M
 
 Stang werkt in het Nederlands en Engels, in kg of lb, met een licht en donker thema.
 
+### Privacy Statement
+[privacy.md](privacy.md)
+
 ### Wat is er nieuw (versie 1.0)
 Eerste versie van Stang.
 
@@ -96,6 +99,9 @@ YOUR DATA, YOUR IPHONE
 Everything is stored locally on your device. No account, no tracking, no analytics. Export a JSON backup whenever you like and restore it on another device.
 
 Stang is available in English and Dutch, in kg or lb, with light and dark themes.
+
+### Privacy Statement
+[privacy.md](privacy.md)
 
 ### What's New (version 1.0)
 The first release of Stang.
