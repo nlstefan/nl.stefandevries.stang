@@ -1,4 +1,4 @@
-##Stang - Workout Logger
+## Stang - Workout Logger
 
 ## Nederlands (nl-NL)
 
